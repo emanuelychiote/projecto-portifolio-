@@ -1,0 +1,217 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipo de letra */
+    font-size: 16px; /* Tamanho de letra */
+    color: #222222; /* Cor do texto */
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e Menu de Navegação */
+header {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center; /* Alinhamento de texto */
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 14px;
+    color: #cccccc;
+    letter-spacing: 3px;
+}
+
+nav {
+    background-color: #333333;
+    padding: 12px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+nav a:hover, nav a.ativo {
+    color: #f0a500;
+    border-bottom: 2px solid #f0a500;
+    padding-bottom: 4px;
+}
+
+/* Contentor Principal */
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 35px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos e Linhas Horizontais */
+h2 {
+    color: #1f1f1f;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h3 {
+    color: #444444;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background-color: #1f1f1f;
+    margin: 20px 0;
+}
+
+/* Secção de Apresentação (Página Inicial) */
+.perfil-box {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.foto-perfil {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border: 4px solid #1f1f1f;
+}
+
+.texto-justificado {
+    text-align: justify;
+    color: #333333;
+}
+
+/* Estilização de Tabelas (Atributos: borda, alinhamento, cor de fundo) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border: 2px solid #1f1f1f; /* Borda */
+    background-color: #ffffff; /* Cor de fundo */
+}
+
+th, td {
+    border: 1px solid #888888;
+    padding: 12px;
+    text-align: left; /* Alinhamento */
+}
+
+th {
+    background-color: #1f1f1f; /* Cor de fundo do cabeçalho */
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2; /* Cor de fundo alternada */
+}
+
+.centro {
+    text-align: center;
+}
+
+/* Cartões de Projetos */
+.projeto-item {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-left: 5px solid #1f1f1f;
+}
+
+.projeto-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-top: 10px;
+    border: 1px solid #cccccc;
+}
+
+/* Formulário de Contacto */
+form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+label {
+    font-weight: bold;
+    color: #1f1f1f;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #999999;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+button {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #444444;
+}
+
+/* Links Sociais */
+.redes-sociais a {
+    display: inline-block;
+    margin-right: 15px;
+    color: #1f1f1f;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #1f1f1f;
+    padding: 8px 14px;
+}
+
+.redes-sociais a:hover {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1f1f1f;
+    color: #cccccc;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
